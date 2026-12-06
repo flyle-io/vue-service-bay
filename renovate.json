@@ -20,5 +20,13 @@
   "patch": {
     "stabilityDays": 3
   },
-  "ignoreTests": false
+  "ignoreTests": false,
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "labels": ["security"],
+    "prConcurrentLimit": 0,
+    "branchConcurrentLimit": 0,
+    "minimumReleaseAge": null,
+    "prCreation": "immediate"
+  }
 }
