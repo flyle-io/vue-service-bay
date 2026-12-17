@@ -49,7 +49,7 @@
     "magic-string": "1.4.5",
     "postcss": "8.5.35",
     "postcss-scss": "4.0.9",
-    "recast": "0.24.3",
+    "recast": "0.24.4",
     "tinyglobby": "0.2.17",
     "zimmerframe": "1.1.5"
   }
