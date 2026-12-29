@@ -1,5 +1,11 @@
 # vue-service-bay
 
+## 0.3.2
+
+### Patch Changes
+
+- [#312](https://github.com/flyle-io/vue-service-bay/pull/312) [`e265599`](https://github.com/flyle-io/vue-service-bay/commit/e2655991861097e5df51181bf7ae3b35d128516a) Thanks [@baseballyama](https://github.com/baseballyama)! - Update dependencies (@babel/types 8.1.5, dom-serializer 3.2.0, postcss 8.5.34)
+
 ## 0.3.1
 
 ### Patch Changes
