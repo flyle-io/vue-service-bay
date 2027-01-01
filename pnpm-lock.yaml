@@ -97,8 +97,8 @@ importers:
         specifier: 4.0.9
         version: 4.0.9(postcss@8.5.35)
       recast:
-        specifier: 0.24.7
-        version: 0.24.7
+        specifier: 0.25.4
+        version: 0.25.4
       tinyglobby:
         specifier: 0.2.17
         version: 0.2.17
@@ -877,8 +877,8 @@ packages:
     resolution: {integrity: sha512-PNaGjoCnw9DBA2Kl8D+8po957z778q/HOPuY2u3Bkw/JO3eC8MDx7jn/PgMtSgpcBbs+6UOjDbwReGpXmRvs0g==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  recast@0.24.7:
-    resolution: {integrity: sha512-YFTbgYtilnkCotv3OfsMGJAGRs323G5JQvObfgWiRpU/Syhk+ILCELDWJAl4aLBkqeWDv8L5Sp19qtv3dfoWRg==}
+  recast@0.25.4:
+    resolution: {integrity: sha512-XEp3384fv6la3uJqisTKE0rU1KaZsgAFeK9zsqE0a36USUD9gKrxvRhxS9Q6GLV/1FeMzJfkzRThIPnCT4eJhw==}
     engines: {node: '>= 22'}
     peerDependencies:
       acorn: '>=6.0.0'
@@ -919,10 +919,6 @@ packages:
   source-map-js@1.3.0:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
-
-  source-map@0.6.1:
-    resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
-    engines: {node: '>=0.10.0'}
 
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
@@ -1742,11 +1738,11 @@ snapshots:
       json-parse-even-better-errors: 6.0.0
       npm-normalize-package-bin: 6.0.0
 
-  recast@0.24.7:
+  recast@0.25.4:
     dependencies:
       ast-types: 0.16.3
       esprima: 4.0.1
-      source-map: 0.6.1
+      source-map-js: 1.3.0
       tiny-invariant: 1.3.3
       tslib: 2.9.1
 
@@ -1789,8 +1785,6 @@ snapshots:
   sisteransi@2.0.1: {}
 
   source-map-js@1.3.0: {}
-
-  source-map@0.6.1: {}
 
   std-env@4.3.0: {}
 
